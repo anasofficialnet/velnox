@@ -30,7 +30,7 @@ Velnox is an open-source information-gathering tool designed for authorized secu
 
 ### Quick Start
 ```bash
-git clone https://github.com/anasofficialnet/velnox.git
+git clone https://github.com/itsanzox/velnox.git
 cd velnox
 chmod +x velnox.sh
 ./velnox.sh
