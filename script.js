@@ -1,4 +1,6 @@
 const msgerForm = get(".msger-inputarea");
+# Copyright (C) 2026 ANAS ABDUL AZIZ (@itsanzox). Unauthorized removal of this notice violates the GPL-3.0 license.
+# SPDX-License-Identifier: GPL-3.0-or-later
 const msgerInput = get(".msger-input");
 const msgerChat = get(".msger-chat");
 const msgerSendBtn = get(".msger-send-btn");

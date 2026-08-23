@@ -99,3 +99,8 @@ All collected data is appended server-side to `data.txt` via `webhook.php`.
 - **Licensed under**: GPL-3.0 — see [LICENSE](LICENSE)
 
 **Note:** Always consult local laws before conducting security testing. Improper use may violate privacy statutes or computer misuse acts.
+
+---
+
+**© 2026 ANAS ABDUL AZIZ (@itsanzox). All rights reserved.**
+Velnox and its source code are the original work of **ANAS ABDUL AZIZ (@itsanzox)**. Licensed under GPL-3.0 — copies and derivatives must retain this copyright notice. Removal of author attribution from any file violates the license.
