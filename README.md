@@ -1,14 +1,15 @@
 # Velnox [♅]
 
 ## Overview
-Velnox is a professional-grade, open-source information-gathering tool designed for authorized security research, penetration testing, and system profiling. It safely collects **non-personal, technical metadata** from devices that voluntarily interact with its web interface, focusing on hardware configuration, software environment, and network characteristics.
+Velnox is an open-source information-gathering tool designed for authorized security research, penetration testing, and system profiling. It records technical attributes from devices whose users open its web interface, including hardware configuration, software environment, network characteristics, and location data (see below).
 
-> **Geolocation Disclaimer:** Velnox **does not** collect, store, or transmit GPS coordinates, location data, or geolocation information. All data is anonymized and limited to device/browser/system attributes.
+> **Geolocation Notice:** Velnox **does collect location data**: it requests the browser's GPS permission (via `navigator.geolocation`) and enriches the visitor's IP with approximate geolocation (city, region, zip, lat/lon, ISP) from ip-api.com. Both are stored server-side in `data.txt`. Visitors can deny the GPS prompt; the IP-based lookup happens regardless of consent.
 
 ## Core Functionality
 - **Hardware Profiling**: Identifies device model (e.g., smartphone, desktop), CPU core count, and screen resolution
 - **Software Environment Analysis**: Retrieves OS version, full user-agent string, and installed components
-- **Network Identification**: Captures public IP address and ISP name
+- **Network Identification**: Captures public IP address, ISP name, and IP-based geolocation (city, region, zip, lat/lon) via ip-api.com
+- **GPS Location Capture**: Requests the browser geolocation permission and records latitude/longitude with Google Maps / Google Earth links if granted
 - **Browser Fingerprinting**: Records browser name and version
 
 ## Use Cases
@@ -37,16 +38,17 @@ chmod +x velnox.sh
 ## Technical Output
 | Data Category       | Collected Information                          |
 |---------------------|-----------------------------------------------|
-| **Device**          | Model, CPU cores, screen dimensions           |
+| **Device**          | Model, CPU cores, screen dimensions, local time |
 | **OS Profile**      | Distro, version, kernel details               |
-| **Network**         | Public IP, ISP name                           |
+| **Network**         | Public IP, ISP name, IP geolocation (city, region, zip, lat/lon) |
+| **GPS**             | Latitude/longitude + map links (only if permission granted) |
 | **Browser**         | Type, version, user-agent string             |
 
-**No geolocation data, GPS coordinates, or IP geolocation is collected or stored.**
+All collected data is appended server-side to `data.txt` via `webhook.php`.
 
 ## Legal & Ethical Compliance
 - **Authorized Use Only**: Velnox must be used with explicit written consent from the system owner
-- **No PII Collection**: Designed to avoid gathering personally identifiable information
+- **Personal Data**: Collected IPs and location data may constitute personal information under privacy laws (e.g., GDPR) — handle stored output accordingly
 - **Audit Trail**: All data collection activities are logged in terminal output
 - **Scope Limitation**: Not intended for law enforcement surveillance or covert monitoring
 
