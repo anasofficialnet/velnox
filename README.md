@@ -85,7 +85,7 @@ All collected data is appended server-side to `data.txt` via `webhook.php`.
 |-------------------|--------------------------------------------------------------|
 | **Tool Name**     | Velnox [♅]                                                    |
 | **Version**       | 0.2                                                          |
-| **Author**        | ANZOX                                                         |
+| **Author**        | ANAS ABDUL AZIZ (Anzox)                                       |
 | **License**       | GNU General Public License v3.0 (GPL-3.0)                    |
 | **Language**      | Bash, PHP, JavaScript, HTML/CSS                              |
 | **Requirements**  | PHP >= 7.x, wget (for cloudflared tunnel download)           |
@@ -95,7 +95,7 @@ All collected data is appended server-side to `data.txt` via `webhook.php`.
 | **Repository**    | Velnox official release                                      |
 
 ### Credits
-- **Developed & Maintained by**: ANZOX
+- **Developed & Maintained by**: ANAS ABDUL AZIZ — [Anzox](https://github.com/itsanzox)
 - **Licensed under**: GPL-3.0 — see [LICENSE](LICENSE)
 
 **Note:** Always consult local laws before conducting security testing. Improper use may violate privacy statutes or computer misuse acts.
