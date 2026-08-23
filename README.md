@@ -45,29 +45,12 @@ chmod +x velnox.sh
          ████   ████████ ████████ ██   ████  ██████  ██    ██
 
       Velnox Ver 0.2
- Velnox is a simple and light tool for information gathering and capture GPS coordinates.
-
- Do you want to use cloudflared tunnel?
- otherwise it will be run on localhost:8080 [Default is Y] [Y/N]: y
-[+] Downloading Cloudflared...
+ Do you want to use cloudflared tunnel? [Default is Y] [Y/N]: y
 [+] Starting php server...
 [+] Starting cloudflared tunnel...
-[*] Direct link: https://xxxx-yyyy-zzzz.trycloudflare.com
+[*] Direct link: https://xxxx-yyyy.trycloudflare.com
 
-[*] Waiting targets, Press Ctrl + C to exit...
-
-[+] Target opened the link!
-[+] IP: 00.00.00.00
-Velnox - Information Gathering Report
-------------------------------------
-Device Information
-----------------------------
-User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0
-Platform: Linux x86_64
-CPU Cores: 8
-Screen Width: 1920
-Screen Height: 1080
-...
+[+] Target opened the link!  [+] IP: 00.00.00.00
 ```
 
 ## Operation
