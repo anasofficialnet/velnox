@@ -1,0 +1,15 @@
+# Captured target data (NEVER commit)
+ip.txt
+data.txt
+saved.ip.txt
+targetreport.txt
+
+# Logs
+cf.log
+
+# Generated at runtime
+index.html
+index.php
+
+# Large binary - auto-downloaded by velnox.sh
+cloudflared
