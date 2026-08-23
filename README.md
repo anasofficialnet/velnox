@@ -18,22 +18,64 @@ Velnox is an open-source information-gathering tool designed for authorized secu
 - Educational demonstrations of client-side data collection
 - Research on device/browser fingerprinting
 
-## Installation & Setup
-```bash
-# Requirements (Debian/Ubuntu-based)
-apt-get update && apt-get install -y php unzip wget
+## Installation
 
-# Deployment
+### Requirements
+| Platform | Command |
+|----------|---------|
+| **Kali / Debian / Ubuntu** | `sudo apt-get update && sudo apt-get install -y php wget` |
+| **Android (Termux)** | `pkg install php wget git` |
+
+> `cloudflared` is downloaded automatically on first run — no manual setup needed.
+
+### Quick Start
+```bash
+git clone https://github.com/anasofficialnet/velnox.git
 cd velnox
 chmod +x velnox.sh
-./velnox.sh  # Launches embedded PHP server on port 8080 by default
+./velnox.sh
+```
+
+## Preview
+```
+       ██    ██ ████████ ██       ███    ██  ██████  ██    ██
+       ██    ██ ██       ██       ████   ██ ██    ██  ██  ██
+       ██    ██ ██████   ██       ██ ██  ██ ██    ██   ████
+        ██  ██  ██       ██       ██  ██ ██ ██    ██  ██  ██
+         ████   ████████ ████████ ██   ████  ██████  ██    ██
+
+      Velnox Ver 0.2
+ Velnox is a simple and light tool for information gathering and capture GPS coordinates.
+
+ Do you want to use cloudflared tunnel?
+ otherwise it will be run on localhost:8080 [Default is Y] [Y/N]: y
+[+] Downloading Cloudflared...
+[+] Starting php server...
+[+] Starting cloudflared tunnel...
+[*] Direct link: https://xxxx-yyyy-zzzz.trycloudflare.com
+
+[*] Waiting targets, Press Ctrl + C to exit...
+
+[+] Target opened the link!
+[+] IP: 00.00.00.00
+Velnox - Information Gathering Report
+------------------------------------
+Device Information
+----------------------------
+User Agent: Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0
+Platform: Linux x86_64
+CPU Cores: 8
+Screen Width: 1920
+Screen Height: 1080
+...
 ```
 
 ## Operation
 1. **Launch** the tool: `./velnox.sh`
-2. **Access** the interface at `http://localhost:8080`
-3. **Interact** with the Assistant UI (no manual location activation required)
-4. **Collect** data from generated `data.txt` and `saved.ip.txt` files
+2. **Choose** server mode — cloudflared tunnel (public link) or localhost:8080
+3. **Share** the generated link with your *authorized* test subject
+4. **Watch** live reports in the terminal as targets interact
+5. **Review** stored output in `data.txt`, `saved.ip.txt`, and `targetreport.txt`
 
 ## Technical Output
 | Data Category       | Collected Information                          |
